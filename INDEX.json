@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  "omega-seal-2026-11-23",
+  "omega-organism-2026-11-23"
+ ]
+}
